@@ -31,6 +31,9 @@ The course assignment is weekly, but the routine runs **daily** because:
 | Enabled | `true` |
 | Output language | Korean (file content) |
 | Manage routines | https://claude.ai/code/routines |
+| Trigger ID | `trig_019RMw2Lo9dJXSprwdYZApBt` |
+| Direct link | https://claude.ai/code/routines/trig_019RMw2Lo9dJXSprwdYZApBt |
+| First run | 2026-04-27 09:01 KST |
 
 ---
 
@@ -107,3 +110,4 @@ The student reviews the PR, then merges or edits before the weekly report deadli
 | Date | Change |
 |---|---|
 | 2026-04-26 | Initial routine spec authored. Daily 09:00 KST, repo `imtomyi/OneMonthProject`, output in Korean. |
+| 2026-04-26 | Created in cloud. Trigger ID `trig_019RMw2Lo9dJXSprwdYZApBt`, first run 2026-04-27 09:01 KST. |

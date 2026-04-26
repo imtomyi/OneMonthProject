@@ -37,7 +37,7 @@ Spec lives in `routine.md`. Summary:
 - Daily 09:00 KST = `0 0 * * *` UTC, environment `Default-2`, model `claude-sonnet-4-6`.
 - Reads `project.md`, summarizes last 7 days of repo activity, creates/updates `docs/weekly-refs/Week{N}_reference.md`, opens a PR — or no-ops if nothing changed.
 - Manage at https://claude.ai/code/routines (cannot delete via API).
-- **Status**: configured but **not yet created** in the cloud. User must say "create it" to trigger the API call via `/schedule`.
+- **Status**: live. Trigger ID `trig_019RMw2Lo9dJXSprwdYZApBt`, first run 2026-04-27 09:01 KST. Manage at https://claude.ai/code/routines/trig_019RMw2Lo9dJXSprwdYZApBt
 
 ---
 
@@ -104,6 +104,6 @@ Recorded above.
 
 ## Open follow-ups
 
-- [ ] User to say "create it" → assistant calls `RemoteTrigger` to actually create the daily routine in Anthropic cloud.
-- [ ] Push current `main` (3 commits) to `https://github.com/imtomyi/OneMonthProject` so the daily routine has something to read. (Routine will fail until the repo exists/is reachable.)
+- [x] ~~Create the routine~~ — done 2026-04-26, ID `trig_019RMw2Lo9dJXSprwdYZApBt`.
+- [ ] **Push current `main` to `https://github.com/imtomyi/OneMonthProject` before 2026-04-27 09:01 KST.** First routine run will fail to clone otherwise.
 - [ ] W2 — Node.js + nvm. Fill in `# Week 2` section of `project.md` after completing the install.
