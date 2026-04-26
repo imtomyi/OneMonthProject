@@ -1,7 +1,12 @@
 # KHUDO — Scheduled Remote Agent (Routine)
 
-> Persistent record of the daily Claude Code routine attached to this repo.
-> Source of truth for re-creating / updating the routine via `/schedule`.
+> ⚠ **STATUS: ABANDONED (2026-04-27).** The created routine `trig_019RMw2Lo9dJXSprwdYZApBt`
+> was filed under another account (`Charlie (Max)`) because the Claude Code CLI on this
+> machine was logged in under Charlie, not the user. Rather than re-create under the
+> correct account, the user opted to handle weekly report prep manually.
+>
+> This file is retained as a historical spec — useful if the user later wants to
+> resurrect the routine under their own account.
 
 ---
 
@@ -111,3 +116,4 @@ The student reviews the PR, then merges or edits before the weekly report deadli
 |---|---|
 | 2026-04-26 | Initial routine spec authored. Daily 09:00 KST, repo `imtomyi/OneMonthProject`, output in Korean. |
 | 2026-04-26 | Created in cloud. Trigger ID `trig_019RMw2Lo9dJXSprwdYZApBt`, first run 2026-04-27 09:01 KST. |
+| 2026-04-27 | Abandoned — discovered routine was created under wrong account (Charlie). User chose manual workflow over re-creating. |

@@ -32,12 +32,11 @@
 
 ## Scheduled remote agent
 
-Spec lives in `routine.md`. Summary:
+**Abandoned.** The routine `trig_019RMw2Lo9dJXSprwdYZApBt` was created under another account (`Charlie (Max)`, not the user's `oodivgpt@gmail.com`) because the local Claude Code CLI was logged in under Charlie. The user opted to handle weekly report prep **manually** rather than re-create under their own account.
 
-- Daily 09:00 KST = `0 0 * * *` UTC, environment `Default-2`, model `claude-sonnet-4-6`.
-- Reads `project.md`, summarizes last 7 days of repo activity, creates/updates `docs/weekly-refs/Week{N}_reference.md`, opens a PR — or no-ops if nothing changed.
-- Manage at https://claude.ai/code/routines (cannot delete via API).
-- **Status**: live. Trigger ID `trig_019RMw2Lo9dJXSprwdYZApBt`, first run 2026-04-27 09:01 KST. Manage at https://claude.ai/code/routines/trig_019RMw2Lo9dJXSprwdYZApBt
+- Do not propose re-creating the routine unless the user explicitly asks.
+- The orphan routine is still live in Charlie's account; harmless (will just fail to clone if the repo isn't pushed).
+- `routine.md` is kept as a historical spec / reference for the prompt and config.
 
 ---
 
@@ -104,6 +103,6 @@ Recorded above.
 
 ## Open follow-ups
 
-- [x] ~~Create the routine~~ — done 2026-04-26, ID `trig_019RMw2Lo9dJXSprwdYZApBt`.
-- [ ] **Push current `main` to `https://github.com/imtomyi/OneMonthProject` before 2026-04-27 09:01 KST.** First routine run will fail to clone otherwise.
+- [x] ~~Create the routine~~ — done 2026-04-26 but under wrong account (Charlie). Abandoned 2026-04-27; user will handle weekly work manually.
+- [ ] Push `main` to `https://github.com/imtomyi/OneMonthProject` whenever convenient (no longer time-critical since routine is abandoned).
 - [ ] W2 — Node.js + nvm. Fill in `# Week 2` section of `project.md` after completing the install.
